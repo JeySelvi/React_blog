@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Understanding React Components",
+    "content": "Components are the building blocks of any React application. They let you split the UI into independent, reusable pieces."
+  },
+  {
+    "id": 2,
+    "title": "Mastering CSS Grid",
+    "content": "CSS Grid is a powerful 2-dimensional layout system that handles both columns and rows, perfect for responsive portfolios."
+  },
+  {
+    "id": 3,
+    "title": "The Magic of State in React",
+    "content": "The useState hook allows components to remember information, like what a user is typing into a search bar."
+  },
+  {
+    "id": 4,
+    "title": "Why Semantic HTML Matters",
+    "content": "Using tags like <header> and <main> instead of just <div> helps screen readers and improves your website's SEO."
+  }
+]
